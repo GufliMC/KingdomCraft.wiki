@@ -32,3 +32,16 @@ dependencies {
 # Javadocs
 
 Read the [javadocs](https://jorisguffens.github.io/KingdomCraft/premium/) for full api coverage.
+
+# Sample usage
+
+```
+KingdomCraftPremium kdcp = KingdomCraftPremiumProvider.get();
+
+PowerApi powerApi = kdcp.powerApi();
+
+// check if this module is enabled
+if ( powerApi != null ) { 
+    float power = powerApi.getPower(user);
+}
+```
