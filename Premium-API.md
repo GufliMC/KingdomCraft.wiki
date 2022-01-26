@@ -29,6 +29,6 @@ dependencies {
 </dependency>
 ```
 
-# API Usage
+# Javadocs
 
-TODO
+Read the [javadocs](https://jorisguffens.github.io/KingdomCraft/premium/) for full api coverage.
