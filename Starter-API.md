@@ -29,7 +29,11 @@ dependencies {
 </dependency>
 ```
 
-# API Usage
+# Javadocs
+
+Read the [javadocs](https://jorisguffens.github.io/KingdomCraft/starter/) for full api coverage.
+
+# Sample usage
 
 #### Kingdoms & users
 
