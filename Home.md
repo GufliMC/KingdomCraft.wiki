@@ -5,5 +5,5 @@
 
 # Development API
 
-**Starter**: https://github.com/jorisguffens/KingdomCraft/wiki/DEV-API---Starter
-**Premium**: https://github.com/jorisguffens/KingdomCraft/wiki/DEV-API---Premium
+**Starter**: https://github.com/jorisguffens/KingdomCraft/wiki/Starter-API<br/>
+**Premium**: https://github.com/jorisguffens/KingdomCraft/wiki/Premium-API
