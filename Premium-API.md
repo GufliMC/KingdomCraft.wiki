@@ -1,0 +1,34 @@
+# Dependencies
+
+#### Gradle
+
+```
+repositories {
+    maven { url 'https://repo.jorisg.com/releases' }
+}
+
+dependencies {
+    implementation 'com.gufli.kingdomcraft.premium:api:6.10.4'
+}
+```
+
+#### Maven
+
+```
+<repositories>
+    <repository>
+        <id>JorisG</id>
+        <url>https://repo.jorisg.com/releases</url>
+    </repository>
+</repositories>
+
+<dependency>
+    <groupId>com.gufli.kingdomcraft.premium</groupId>
+    <artifactId>api</artifactId>
+    <version>6.10.4</version>
+</dependency>
+```
+
+# API Usage
+
+TODO
