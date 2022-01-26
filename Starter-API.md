@@ -8,7 +8,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.gufli.kingdomcraft:api:6.10.1'
+    implementation 'com.gufli.kingdomcraft.starter:api:6.10.1'
 }
 ```
 
@@ -23,7 +23,7 @@ dependencies {
 </repositories>
 
 <dependency>
-    <groupId>com.gufli.kingdomcraft</groupId>
+    <groupId>com.gufli.kingdomcraft.starter</groupId>
     <artifactId>api</artifactId>
     <version>6.10.1</version>
 </dependency>
