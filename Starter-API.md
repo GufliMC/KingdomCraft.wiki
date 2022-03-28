@@ -8,7 +8,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.gufli.kingdomcraft.starter:api:6.10.1'
+    compileOnly 'com.gufli.kingdomcraft.starter:api:6.10.1'
 }
 ```
 
@@ -26,6 +26,7 @@ dependencies {
     <groupId>com.gufli.kingdomcraft.starter</groupId>
     <artifactId>api</artifactId>
     <version>6.10.1</version>
+    <scope>provided</scope>
 </dependency>
 ```
 
