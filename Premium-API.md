@@ -25,7 +25,7 @@ dependencies {
 <dependency>
     <groupId>com.gufli.kingdomcraft.premium</groupId>
     <artifactId>api</artifactId>
-    <version>6.13.0</version>
+    <version>7.1.2</version>
     <scope>provided</scope>
 </dependency>
 ```
