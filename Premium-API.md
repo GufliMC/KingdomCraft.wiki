@@ -8,7 +8,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'com.gufli.kingdomcraft.premium:api:6.13.0'
+    compileOnly 'com.gufli.kingdomcraft.premium:api:7.1.2'
 }
 ```
 
