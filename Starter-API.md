@@ -32,7 +32,7 @@ dependencies {
 
 # Javadocs
 
-Read the [javadocs](https://jorisguffens.github.io/KingdomCraft/starter/) for full api coverage.
+Read the [javadocs](https://guflimc.github.io/KingdomCraft/starter/) for full api coverage.
 
 # Sample usage
 
